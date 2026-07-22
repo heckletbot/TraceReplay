@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trace-replay"
+version = "0.1.0"
+description = "Build, replay, and analyze LLM request traces for router/serving evaluation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "trace-replay contributors" }]
+keywords = ["llm", "trace", "replay", "benchmark", "vllm"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+trace-build = "trace_replay.build_trace:main"
+trace-analyze = "trace_replay.analyze_result:main"
+trace-replay = "trace_replay.replay_trace:main"
+
+[tool.setuptools.packages.find]
+include = ["trace_replay*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

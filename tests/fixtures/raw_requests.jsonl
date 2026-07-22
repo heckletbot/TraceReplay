@@ -1,0 +1,7 @@
+{"session_id": "sess-A", "request_id": "req-A1", "model": "glm-5", "send_time": 1700000000.0, "receive_time": 1700000001.5, "messages": [{"role": "user", "content": "hello"}], "prompt_tokens": 10, "completion_tokens": 20, "backend_id": "worker-1", "cached_tokens": 3}
+{"session_id": "sess-A", "model": "glm-5", "send_time": 1700000003.0, "receive_time": 1700000004.0, "messages": [{"role": "assistant", "content": null, "tool_calls": [{"id": "call_1", "type": "function", "function": {"name": "search", "arguments": ""}}, {"id": "call_2", "type": "function", "function": {"name": "lookup", "arguments": "{not-json"}}]}], "tools": [{"type": "function", "function": {"name": "search", "parameters": {}}}], "tool_choice": "auto"}
+{"conversation_id": "sess-B", "model_name": "glm-5", "timestamp": "2024-01-01T00:00:00Z", "prompt": "what is 1+1?", "input_tokens": 5, "output_tokens": 3, "worker_id": "worker-2"}
+{"session_id": "sess-B", "req_id": "req-B2", "model": "glm-5", "timestamp": 1704067205.0, "messages": [{"role": "user", "content": "follow up"}], "headers": {"X-Custom": "v1"}, "prefix_hit_tokens": 2, "path": "/v1/chat/completions"}
+{"session_id": "bad-no-model", "messages": [{"role": "user", "content": "x"}]}
+{"model": "glm-5"}
+not-a-json-line

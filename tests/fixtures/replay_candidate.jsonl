@@ -1,0 +1,4 @@
+{"session_id": "s1", "turn_id": 1, "success": true, "ttft_ms": 80.0, "latency_ms": 400.0, "start_time_ms": 1000, "end_time_ms": 1400}
+{"session_id": "s1", "turn_id": 2, "success": true, "ttft_ms": 160.0, "latency_ms": 480.0, "start_time_ms": 1800, "end_time_ms": 2280}
+{"session_id": "s2", "turn_id": 1, "success": true, "ttft_ms": 120.0, "latency_ms": 420.0, "start_time_ms": 3000, "end_time_ms": 3420}
+{"session_id": "s2", "turn_id": 2, "success": true, "ttft_ms": 140.0, "latency_ms": 450.0, "start_time_ms": 3600, "end_time_ms": 4050}
