@@ -1,0 +1,4 @@
+{
+  "name": "trace-replay",
+  "install": "python3 -m pip install --user -e \".[dev]\""
+}
